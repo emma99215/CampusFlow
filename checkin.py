@@ -1,5 +1,3 @@
-"""Audit a fixed snapshot of the U-M events feed for the proposal check-in."""
-
 import json
 from collections import Counter
 from pathlib import Path
