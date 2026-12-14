@@ -39,7 +39,9 @@ The Streamlit application provides three ways to explore the data.
 3. **Compare Schedules**
    - Compare dynamic programming and greedy schedules.
    - Evaluate total preference scores, event counts, and campus switches.
-   - Explore event overlap through a conflict heatmap.
+   - Each heatmap cell shows the peak number of simultaneous eligible
+  sessions during a 30-minute interval or the remaining part of the
+  window. Counts exclude travel time and do not measure attendance.
 
 ### System Guarantees and Limitations
 
