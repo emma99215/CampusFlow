@@ -85,3 +85,23 @@ and data, and to draft this log from our previous work.
 
 The review identified a nested project folder that would prevent
 the documented commands from working at the repository root.
+
+## December 14, 2026 — Final verification and video preparation
+
+I asked Codex to verify the final GitHub repository by cloning
+it into a fresh environment and following the installation
+instructions in README.md.
+
+The clean-clone test confirmed that the dependencies installed
+successfully, the dataset loaded correctly, all 15 tests passed,
+and the Streamlit application started successfully.
+
+I also asked Codex to explain the dynamic programming and greedy
+algorithms, including the role of the best and parent lists,
+backtracking, time complexity, and exhaustive-search testing.
+
+Codex helped me draft and revise the video narration. I adjusted
+the script length after practicing the demonstration to fit the
+required time limit. I kept the scheduling example and algorithm
+comparison because they clearly demonstrate how user preferences
+affect the recommended schedule.
