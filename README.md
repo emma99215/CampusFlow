@@ -131,7 +131,8 @@ affect scheduling decisions.
 | Same-campus travel time | 20 minutes |
 | Cross-campus travel time | 40 minutes |
 
-1. Open **Browse events** and explore the 10 eligible sessions.
+1. Open **Browse events**, clear the search filters, and check
+   **Show only schedulable sessions in my time window** to see 10 sessions.
 2. Open **Rate & plan**.
 3. Assign a score of 5 to Startup Career Series: VC Panel.
 4. Keep all other preference scores at 1.
